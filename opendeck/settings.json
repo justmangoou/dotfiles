@@ -1,0 +1,15 @@
+{
+  "autolaunch": true,
+  "background": true,
+  "brightness": 50,
+  "developer": true,
+  "disableelgato": false,
+  "language": "en",
+  "rotation": 0,
+  "separatewine": false,
+  "sleep_timeout_minutes": 0,
+  "sleep_when_computer_locked": false,
+  "statistics": false,
+  "updatecheck": false,
+  "version": "2.14.2"
+}

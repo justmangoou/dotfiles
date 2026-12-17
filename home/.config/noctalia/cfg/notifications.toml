@@ -1,0 +1,9 @@
+# Notifications and OSD follow the focused monitor, solid black.
+
+[notification]
+follow_focused_output = true
+background_opacity = 1.0
+
+[osd]
+follow_focused_output = true
+background_opacity = 1.0

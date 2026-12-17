@@ -1,0 +1,15 @@
+# ── Input ──
+[input.keyboard]
+layout = "us"
+repeat_delay = 300
+repeat_rate = 50
+numlock_toggle = true
+
+[input.mouse]
+accel_profile = "flat"
+sensitivity = 0.0
+
+[input.cursor]
+theme = "capitaine-cursors"
+size = 24
+follows_focus = true

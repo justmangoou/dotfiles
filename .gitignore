@@ -1,0 +1,7 @@
+target/
+node_modules/
+.svelte-kit/
+__pycache__/
+# Built from each plugin's pi/ folder. Clip's page is written by hand.
+crates/*/assets/pi
+!crates/oa-clip/assets/pi

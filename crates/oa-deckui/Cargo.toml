@@ -1,0 +1,8 @@
+[package]
+name = "deckui"
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+base64.workspace = true

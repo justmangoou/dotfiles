@@ -1,0 +1,20 @@
+# ── Outputs ──
+[output.DP-2]
+mode = "2560x1440@143.912"
+transform = "90"
+position = [0, 0]
+
+[output.DP-2.layout.scrolling]
+default_extent_fraction = 1.0
+
+[output.DP-3]
+mode = "2560x1440@239.992"
+position = [1440, 0]
+focus_at_startup = true
+
+[output.HDMI-A-1]
+mode = "1920x1200@59.950"
+position = [1440, 1440]
+
+[output.HDMI-A-1.layout.scrolling]
+default_extent_fraction = 1.0

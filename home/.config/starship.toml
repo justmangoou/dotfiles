@@ -1,0 +1,135 @@
+# Teal prompt for a black OLED screen: dim fills, soft text, no large bright blocks.
+"$schema" = 'https://starship.rs/config-schema.json'
+add_newline = true
+palette = 'oled_teal'
+format = """
+[](fg:time_bg)\
+$time\
+[](fg:time_bg bg:dir_bg)\
+$username\
+$hostname\
+$directory\
+$git_branch\
+$git_status\
+$nodejs\
+$deno\
+$bun\
+$rust\
+$python\
+$golang\
+$c\
+$cpp\
+$java\
+$kotlin\
+$php\
+$ruby\
+$lua\
+$zig\
+$haskell\
+$dotnet\
+$swift\
+$docker_context\
+[](fg:prev_bg)\
+$cmd_duration\
+$line_break\
+$character"""
+
+[palettes.oled_teal]
+time_bg = '#1f4a45'
+dir_bg = '#24303c'
+info_bg = '#1e1e2e'
+teal = '#94e2d5'
+soft = '#bac2de'
+muted = '#9399b2'
+warn = '#d9c48f'
+error = '#e78a9f'
+
+[time]
+disabled = false
+time_format = '%R'
+format = '[ $time ](fg:teal bg:time_bg)'
+
+[directory]
+format = '[ $path]($style)[$read_only]($read_only_style)[ ](bg:dir_bg)'
+style = 'bold fg:soft bg:dir_bg'
+read_only = " "
+read_only_style = 'fg:error bg:dir_bg'
+truncation_length = 2
+fish_style_pwd_dir_length = 1
+truncation_symbol = '…/'
+
+[username]
+format = '[ $user](fg:warn bg:dir_bg)'
+
+[hostname]
+ssh_only = true
+format = '[@$hostname](fg:warn bg:dir_bg)'
+
+[git_branch]
+format = '[](fg:prev_bg bg:info_bg)[  $branch ](fg:teal bg:info_bg)'
+
+[git_status]
+format = '([$all_status$ahead_behind ](fg:warn bg:info_bg))'
+
+[nodejs]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[deno]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[bun]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[rust]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[python]
+format = '[](fg:prev_bg bg:info_bg)[  $version( \($virtualenv\)) ](fg:muted bg:info_bg)'
+
+[golang]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[c]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[cpp]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+disabled = false
+
+[java]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[kotlin]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[php]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[ruby]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[lua]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[zig]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[haskell]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[dotnet]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[swift]
+format = '[](fg:prev_bg bg:info_bg)[  $version ](fg:muted bg:info_bg)'
+
+[docker_context]
+format = '[](fg:prev_bg bg:info_bg)[  $context ](fg:muted bg:info_bg)'
+
+[cmd_duration]
+min_time = 2000
+format = '[ took $duration](fg:muted)'
+
+[character]
+success_symbol = '[❯](bold fg:teal)'
+error_symbol = '[❯](bold fg:error)'

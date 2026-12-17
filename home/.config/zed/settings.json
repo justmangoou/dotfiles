@@ -1,0 +1,79 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "agent_servers": {
+    "claude-acp": {
+      "default_config_options": {
+        "mode": "plan",
+        "effort": "medium",
+        "model": "sonnet"
+      },
+      "type": "registry"
+    },
+    "github-copilot-cli": {
+      "type": "registry"
+    }
+  },
+  "agent": {
+    "sidebar_side": "right",
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "base_keymap": "JetBrains",
+  "edit_predictions": {
+    "provider": "copilot"
+  },
+  "icon_theme": "Catppuccin Mocha",
+  "cli_default_open_behavior": "new_window",
+  "project_panel": {
+    "dock": "left",
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Catppuccin Espresso (Blur) [Heavy]",
+  },
+  "format_on_save": "off",
+  "languages": {
+    "Typst": {
+			"soft_wrap": "none",
+		},
+    "Rust": {
+      "format_on_save": "on",
+    },
+  },
+  "lsp": {
+    "tinymist": {
+			"initialization_options": {
+				"preview": {
+					"background": {
+						"enabled": true,
+					},
+				},
+			},
+
+			"settings": {
+				"exportPdf": "onSave",
+				"outputPath": "$root/$name",
+
+				"formatterMode": "typstyle",
+			}
+		},
+    "rust-analyzer": {
+      "initialization_options": {
+        "check": {
+          "command": "clippy",
+        },
+      },
+    },
+  },
+}

@@ -1,0 +1,17 @@
+# Umbriel, translated from the niri config. Check edits with: umbriel config validate
+# Reference: https://docs.noctalia.dev/umbriel/
+
+[include]
+files = [
+  "cfg/setup.toml",
+  "cfg/outputs.toml",
+  "cfg/input.toml",
+  "cfg/layout.toml",
+  "cfg/animation.toml",
+  "cfg/rules.toml",
+  "cfg/keybinds.toml",
+]
+
+# Noctalia writes its palette here when its Umbriel theme template is enabled.
+[include.optional]
+files = ["noctalia.toml"]

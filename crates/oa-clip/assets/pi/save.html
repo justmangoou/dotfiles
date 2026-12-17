@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  body { font-family: sans-serif; background: #2d2d2d; color: #d8d8d8; margin: 0; padding: 12px; }
+  label { display: block; font-size: 12px; margin: 10px 0 4px; opacity: .8; }
+  select { width: 100%; box-sizing: border-box; background-color: #1c1c1c !important; color: #eee !important; border: 1px solid #444 !important; border-radius: 4px; padding: 6px; font: inherit; color-scheme: dark; }
+  select option { background-color: #1c1c1c; color: #eee; }
+  .row { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+  small { display: block; margin-top: 12px; opacity: .6; line-height: 1.4; }
+</style>
+<script>
+  function connectElgatoStreamDeckSocket(port, uuid, registerEvent, info, actionInfo) {
+    const ws = new WebSocket("ws://127.0.0.1:" + port);
+    actionInfo = JSON.parse(actionInfo);
+    const settings = actionInfo.payload.settings || {};
+    ws.onopen = () => ws.send(JSON.stringify({ event: registerEvent, uuid }));
+    const save = () => ws.send(JSON.stringify({ event: "setSettings", context: actionInfo.context, payload: settings }));
+    const sel = document.getElementById("seconds");
+    sel.value = String(settings.seconds ?? 30);
+    sel.onchange = () => { settings.seconds = parseInt(sel.value, 10); save(); };
+    const chk = document.getElementById("restart");
+    chk.checked = !!settings.restart;
+    chk.onchange = () => { settings.restart = chk.checked; save(); };
+  }
+</script>
+</head>
+<body>
+<label for="seconds">How much to save</label>
+<select id="seconds">
+  <option value="0">Whole buffer</option>
+  <option value="10">Last 10 seconds</option>
+  <option value="30">Last 30 seconds</option>
+  <option value="60">Last 1 minute</option>
+  <option value="300">Last 5 minutes</option>
+  <option value="600">Last 10 minutes</option>
+  <option value="1800">Last 30 minutes</option>
+</select>
+<div class="row"><input id="restart" type="checkbox" /><label for="restart" style="margin:0">Clear the buffer after saving</label></div>
+<small>The key shows the file it wrote for a few seconds afterwards. On a dial, turning changes this length and keeps it; pressing the dial or tapping the strip saves. Lengths longer than the buffer read as the whole of it.</small>
+</body>
+</html>

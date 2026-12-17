@@ -1,0 +1,23 @@
+# ── Layout and looks ──
+[layout]
+mode = "scrolling"
+gap = 12
+extent_presets = [0.333, 0.5, 0.667]
+
+[layout.scrolling]
+default_extent_fraction = 0.5
+center_focused = "never"
+center_underfull_strip = false
+
+[appearance]
+prefer_no_csd = true
+border_width = 0
+corner_radius = 20
+
+[appearance.blur]
+passes = 2
+radius = 3
+noise = 0.03
+saturation = 1.0
+# Blur the windows behind, not only the wallpaper. Costs more GPU.
+optimized = false

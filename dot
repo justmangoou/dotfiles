@@ -1,0 +1,96 @@
+#!/usr/bin/env bash
+# The one script for this repository: configs, agent skills and Stream Deck plugins.
+set -euo pipefail
+
+DEFAULT_REPOSITORY='git@github.com:justmangoou/dotfiles.git'
+
+die() { printf 'dot: %s\n' "$*" >&2; exit 1; }
+
+usage() {
+  cat <<'EOT'
+Usage: dot <command>
+
+Configs
+  add [--force] <path>...  Take a file or folder from ~ into home/ and link it.
+                           On a tracked file that is no longer a link, the live
+                           copy replaces the repo copy (review with: dot diff).
+  link [--dry-run|--backup]
+                           Link everything in home/ into ~. Changes nothing if a
+                           file is in the way; --backup renames such files to
+                           <name>.<time>.bak first.
+  status                   Show files that are unlinked, differ or are new,
+                           followed by git status.
+
+Agent skills
+  skills add <source> [--skill <name> ...]
+                           Track a skills.sh source and install it. No skill
+                           names means every skill in the source.
+  skills remove <source>   Remove a source's named skills and stop tracking it.
+  skills install           Install every source in home/.agents/skills.tsv.
+  skills update            Update installed community skills.
+  skills list              Show tracked sources and custom skills.
+
+Stream Deck (CachyOS / Arch)
+  setup                    Install programs, build plugins, restore profiles.
+  check                    Type-check the plugin settings pages.
+  build <clip|limusic|macro|all>
+                           Build and install a plugin into OpenDeck.
+  profiles-export          Copy the live OpenDeck profiles into opendeck/.
+  profiles-install         Copy opendeck/ profiles to OpenDeck (quit it first).
+
+New machine
+  install [--repo <url>] [--dir <path>] [--backup] [--skip-skills]
+                           Clone, link and install skills. Works through curl.
+
+Anything else is passed to git in this repository (diff, commit, ...).
+EOT
+}
+
+# Runs before anything else needs the repository, so it also works from `curl | bash`.
+bootstrap() {
+  local repository="$DEFAULT_REPOSITORY" directory="${DOTFILES_DIR:-$HOME/.dotfiles}" skills=1
+  local -a link_args=()
+  while (( $# > 0 )); do
+    case "$1" in
+      --repo) (( $# >= 2 )) || die '--repo requires a URL.'; repository="$2"; shift 2 ;;
+      --dir) (( $# >= 2 )) || die '--dir requires a path.'; directory="$2"; shift 2 ;;
+      --backup) link_args=(--backup); shift ;;
+      --skip-skills) skills=0; shift ;;
+      *) die "unknown option: $1" ;;
+    esac
+  done
+  command -v git >/dev/null 2>&1 || die 'git is required.'
+  [[ -e "$directory" ]] || git clone "$repository" "$directory" </dev/null
+  [[ -x "$directory/dot" ]] || die "not a checkout of this repository: $directory"
+  "$directory/dot" link "${link_args[@]}" </dev/null
+  (( skills == 0 )) || "$directory/dot" skills install </dev/null
+  printf 'Installed. Start a new Fish shell, then run: dotfiles status\n'
+}
+
+if [[ "${1:-}" == install ]]; then
+  shift
+  bootstrap "$@"
+  exit
+fi
+
+REPO="$(cd -- "$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]:-.}")")" && pwd -P)"
+SOURCE="$REPO/home"
+TARGET="${DOTFILES_HOME:-$HOME}"
+for module in configs skills opendeck/opendeck; do
+  # shellcheck source=/dev/null
+  source "$REPO/scripts/$module.sh"
+done
+
+case "${1:-}" in
+  link) shift; cmd_link "$@" ;;
+  add) shift; cmd_add "$@" ;;
+  status) cmd_status ;;
+  skills) shift; cmd_skills "$@" ;;
+  setup) cmd_setup ;;
+  check) cmd_check ;;
+  build) shift; cmd_build "$@" ;;
+  profiles-export) cmd_profiles export ;;
+  profiles-install) cmd_profiles install ;;
+  ''|help|-h|--help) usage ;;
+  *) exec git -C "$REPO" "$@" ;;
+esac

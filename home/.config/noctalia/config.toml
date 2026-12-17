@@ -1,0 +1,12 @@
+# Noctalia config — DP-3 (MSI MAG 271QPX, 1440p 240Hz QD-OLED) + HDMI-A-1 (1920x1200)
+# Settings are split across cfg/*.toml.
+
+[include]
+files = [
+    "cfg/shell.toml",
+    "cfg/theme.toml",
+    "cfg/bar.toml",
+    "cfg/notifications.toml",
+    "cfg/idle.toml",
+    "cfg/services.toml",
+]

@@ -1,0 +1,22 @@
+[general]
+autostart = [
+  "noctalia",
+  "fcitx5 -d",
+  # Live wallpaper on the main monitor only; HDMI-A-1 keeps the Noctalia wallpaper.
+  "linux-wallpaperengine --screen-root DP-3 --fps 30 3600333874",
+]
+
+[environment]
+ELECTRON_OZONE_PLATFORM_HINT = "wayland"
+GDK_BACKEND = "wayland,x11"
+QT_QPA_PLATFORM = "wayland;xcb"
+QT_QPA_PLATFORMTHEME = "gtk3"
+QT_WAYLAND_DISABLE_WINDOWDECORATION = "1"
+# NVIDIA
+GBM_BACKEND = "nvidia-drm"
+__GLX_VENDOR_LIBRARY_NAME = "nvidia"
+LIBVA_DRIVER_NAME = "nvidia"
+NVD_BACKEND = "direct"
+# XWayland cursor
+XCURSOR_THEME = "capitaine-cursors"
+XCURSOR_SIZE = "24"

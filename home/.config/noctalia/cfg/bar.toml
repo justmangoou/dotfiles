@@ -1,0 +1,52 @@
+# Bar layout. DP-3 (OLED) keeps the bar but auto-hides it.
+
+[bar.main]
+position = "top"
+thickness = 32
+capsule = true
+capsule_fill = "surface_variant"
+background_opacity = 1.0
+border_width = 0.0
+shadow = false                    # shadows are invisible on black anyway
+margin_ends = 0
+start = [ "launcher", "workspaces", "active_window" ]
+center = [ "clock", "date" ]
+end = [
+    "media",
+    "cpu",
+    "ram",
+    "temp",
+    "tray",
+    "notifications",
+    "clipboard",
+    "network",
+    "bluetooth",
+    "volume",
+    "control-center",
+    "session"
+]
+
+# OLED: bar exists but stays hidden until you hover the top edge,
+# so no static pixels burn in and windows get the full screen.
+[bar.main.monitor."DP-3"]
+enabled = true
+auto_hide = true
+reserve_space = false
+layer = "overlay"
+
+# Widget instances referenced by name above.
+[widget.cpu]
+type = "sysmon"
+stat = "cpu_usage"
+
+[widget.ram]
+type = "sysmon"
+stat = "ram_used"
+
+[widget.temp]
+type = "sysmon"
+stat = "cpu_temp"
+
+[widget.active_window]
+type = "active_window"
+max_length = 320.0

@@ -1,0 +1,7 @@
+{
+  "buffer_secs": 600,
+  "autostart": true,
+  "quality": "high",
+  "codec": "hevc",
+  "bitrate_kbps": 20000
+}

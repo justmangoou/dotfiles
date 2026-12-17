@@ -1,0 +1,16 @@
+# One theme for every app. Colors: palettes/Catppuccin-Teal.json (Abyss.json is the old one).
+# After editing the palette: noctalia msg templates-apply
+
+[theme]
+source = "custom"
+custom_palette = "Catppuccin-Teal"
+mode = "dark"
+# Black background for the OLED. Set to false for Catppuccin's own #1e1e2e.
+pure_black_dark = true
+
+# Apps that get these colors.
+[theme.templates]
+enable_builtin_templates = true
+builtin_ids = ["alacritty", "btop", "gtk3", "gtk4", "niri", "umbriel"]
+enable_community_templates = true
+community_ids = ["micro", "zed"]

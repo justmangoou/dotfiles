@@ -1,0 +1,20 @@
+# ── Animations ──
+[animation.workspaces]
+curve = "spring:1,1000"
+
+[animation.windows_in]
+duration_ms = 150
+curve = "easeout"
+
+[animation.windows_out]
+duration_ms = 150
+curve = "easeout"
+
+[animation.windows_move]
+curve = "spring:1,800"
+
+[animation.windows_resize]
+curve = "spring:1,1000"
+
+[animation.overview]
+curve = "spring:1,900"

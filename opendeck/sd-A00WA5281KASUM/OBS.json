@@ -1,0 +1,983 @@
+{
+  "infobars": [],
+  "keys": [
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": false,
+        "encoder": null,
+        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+        "name": "Switch Profile",
+        "plugin": "com.amansprojects.starterpack.sdPlugin",
+        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/switchProfile.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Switch the selected profile",
+        "uuid": "com.amansprojects.starterpack.switchprofile",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.0.0",
+      "current_state": 0,
+      "settings": {
+        "anticlockwise": "Default",
+        "clockwise": "Default",
+        "device": "sd-A00WA5281KASUM",
+        "profile": "Default"
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDQiIGhlaWdodD0iMTQ0IiB2aWV3Qm94PSIwIDAgMTQ0IDE0NCI+PHJlY3Qgd2lkdGg9IjE0NCIgaGVpZ2h0PSIxNDQiIHJ4PSIxNCIgZmlsbD0iIzI2MjgyZCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LDE0KSBzY2FsZSgyLjUpIiBmaWxsPSJub25lIiBzdHJva2U9IiNlNmU4ZWIiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDExLjUgMTIgNGw5IDcuNU01LjUgMTB2MTBoNXYtNmgzdjZoNVYxMCIvPjwvZz48dGV4dCB4PSIxNCIgeT0iMTI4IiBmaWxsPSIjZmZmZmZmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGxldHRlci1zcGFjaW5nPSItMC41Ij5Ib21lPC90ZXh0Pjwvc3ZnPgo=",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": false,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad"
+        ],
+        "disable_automatic_states": true,
+        "encoder": null,
+        "icon": "plugins/de.felitendo.obs-tools.sdPlugin/images/actions/record.svg",
+        "name": "Recording Toggle",
+        "plugin": "de.felitendo.obs-tools.sdPlugin",
+        "property_inspector": "",
+        "states": [
+          {
+            "alignment": "bottom",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/keys/record.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 11,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          },
+          {
+            "alignment": "bottom",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/keys/record-on.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 11,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Start, stop or pause recording, on this PC or on another OBS in your network.",
+        "uuid": "de.felitendo.obs-tools.recordtoggle",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.1.0",
+      "current_state": 0,
+      "settings": {},
+      "states": [
+        {
+          "alignment": "bottom",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ0IDIyKSBzY2FsZSgyLjMzMykiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNkI2QiIgY29sb3I9IiM2QjZCNkIiIHN0cm9rZS13aWR0aD0iMi44NjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIgMTIpIHNjYWxlKDAuODM5KSB0cmFuc2xhdGUoLTEyIC0xMy4xMDMpIj48cGF0aCBkPSJNMTIgM3Y5Ii8+PHBhdGggZD0iTTE4LjQgNi42YTkgOSAwIDEgMS0xMi44IDAiLz48L2c+PC9nPjx0ZXh0IHg9IjcyIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSInSW50ZXInLCdOb3RvIFNhbnMnLCdEZWphVnUgU2FucycsJ0xpYmVyYXRpb24gU2Fucycsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzlBOUFBMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T0JTIG9mZmxpbmU8L3RleHQ+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        },
+        {
+          "alignment": "bottom",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ0IDIyKSBzY2FsZSgyLjMzMykiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNkI2QiIgY29sb3I9IiM2QjZCNkIiIHN0cm9rZS13aWR0aD0iMi44NjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIgMTIpIHNjYWxlKDAuODM5KSB0cmFuc2xhdGUoLTEyIC0xMy4xMDMpIj48cGF0aCBkPSJNMTIgM3Y5Ii8+PHBhdGggZD0iTTE4LjQgNi42YTkgOSAwIDEgMS0xMi44IDAiLz48L2c+PC9nPjx0ZXh0IHg9IjcyIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSInSW50ZXInLCdOb3RvIFNhbnMnLCdEZWphVnUgU2FucycsJ0xpYmVyYXRpb24gU2Fucycsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzlBOUFBMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T0JTIG9mZmxpbmU8L3RleHQ+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad"
+        ],
+        "disable_automatic_states": true,
+        "encoder": null,
+        "icon": "plugins/de.felitendo.obs-tools.sdPlugin/images/actions/stream.svg",
+        "name": "Streaming Toggle",
+        "plugin": "de.felitendo.obs-tools.sdPlugin",
+        "property_inspector": "",
+        "states": [
+          {
+            "alignment": "bottom",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/keys/stream.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 11,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          },
+          {
+            "alignment": "bottom",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/keys/stream-on.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 11,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Start or stop streaming, on this PC or on another OBS in your network.",
+        "uuid": "de.felitendo.obs-tools.streamtoggle",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.2.0",
+      "current_state": 0,
+      "settings": {},
+      "states": [
+        {
+          "alignment": "bottom",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ0IDIyKSBzY2FsZSgyLjMzMykiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNkI2QiIgY29sb3I9IiM2QjZCNkIiIHN0cm9rZS13aWR0aD0iMi44NjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIgMTIpIHNjYWxlKDAuODM5KSB0cmFuc2xhdGUoLTEyIC0xMy4xMDMpIj48cGF0aCBkPSJNMTIgM3Y5Ii8+PHBhdGggZD0iTTE4LjQgNi42YTkgOSAwIDEgMS0xMi44IDAiLz48L2c+PC9nPjx0ZXh0IHg9IjcyIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSInSW50ZXInLCdOb3RvIFNhbnMnLCdEZWphVnUgU2FucycsJ0xpYmVyYXRpb24gU2Fucycsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzlBOUFBMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T0JTIG9mZmxpbmU8L3RleHQ+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        },
+        {
+          "alignment": "bottom",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ0IDIyKSBzY2FsZSgyLjMzMykiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNkI2QiIgY29sb3I9IiM2QjZCNkIiIHN0cm9rZS13aWR0aD0iMi44NjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIgMTIpIHNjYWxlKDAuODM5KSB0cmFuc2xhdGUoLTEyIC0xMy4xMDMpIj48cGF0aCBkPSJNMTIgM3Y5Ii8+PHBhdGggZD0iTTE4LjQgNi42YTkgOSAwIDEgMS0xMi44IDAiLz48L2c+PC9nPjx0ZXh0IHg9IjcyIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSInSW50ZXInLCdOb3RvIFNhbnMnLCdEZWphVnUgU2FucycsJ0xpYmVyYXRpb24gU2Fucycsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzlBOUFBMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T0JTIG9mZmxpbmU8L3RleHQ+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad"
+        ],
+        "disable_automatic_states": true,
+        "encoder": null,
+        "icon": "plugins/de.felitendo.obs-tools.sdPlugin/images/actions/back.svg",
+        "name": "Last Scene",
+        "plugin": "de.felitendo.obs-tools.sdPlugin",
+        "property_inspector": "",
+        "states": [
+          {
+            "alignment": "bottom",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/keys/back.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 11,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Go back to the scene that was live before. Shows its name.",
+        "uuid": "de.felitendo.obs-tools.previousscene",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.3.0",
+      "current_state": 0,
+      "settings": {},
+      "states": [
+        {
+          "alignment": "bottom",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ0IDIyKSBzY2FsZSgyLjMzMykiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNkI2QiIgY29sb3I9IiM2QjZCNkIiIHN0cm9rZS13aWR0aD0iMi44NjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIgMTIpIHNjYWxlKDAuODM5KSB0cmFuc2xhdGUoLTEyIC0xMy4xMDMpIj48cGF0aCBkPSJNMTIgM3Y5Ii8+PHBhdGggZD0iTTE4LjQgNi42YTkgOSAwIDEgMS0xMi44IDAiLz48L2c+PC9nPjx0ZXh0IHg9IjcyIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSInSW50ZXInLCdOb3RvIFNhbnMnLCdEZWphVnUgU2FucycsJ0xpYmVyYXRpb24gU2Fucycsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzlBOUFBMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T0JTIG9mZmxpbmU8L3RleHQ+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad"
+        ],
+        "disable_automatic_states": true,
+        "encoder": null,
+        "icon": "plugins/de.felitendo.obs-tools.sdPlugin/images/actions/next.svg",
+        "name": "Next Scene",
+        "plugin": "de.felitendo.obs-tools.sdPlugin",
+        "property_inspector": "",
+        "states": [
+          {
+            "alignment": "bottom",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/keys/next.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 11,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Go to the next scene in the scene list, or the one above.",
+        "uuid": "de.felitendo.obs-tools.nextscene",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.4.0",
+      "current_state": 0,
+      "settings": {},
+      "states": [
+        {
+          "alignment": "bottom",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ0IDIyKSBzY2FsZSgyLjMzMykiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNkI2QiIgY29sb3I9IiM2QjZCNkIiIHN0cm9rZS13aWR0aD0iMi44NjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIgMTIpIHNjYWxlKDAuODM5KSB0cmFuc2xhdGUoLTEyIC0xMy4xMDMpIj48cGF0aCBkPSJNMTIgM3Y5Ii8+PHBhdGggZD0iTTE4LjQgNi42YTkgOSAwIDEgMS0xMi44IDAiLz48L2c+PC9nPjx0ZXh0IHg9IjcyIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSInSW50ZXInLCdOb3RvIFNhbnMnLCdEZWphVnUgU2FucycsJ0xpYmVyYXRpb24gU2Fucycsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzlBOUFBMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T0JTIG9mZmxpbmU8L3RleHQ+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad"
+        ],
+        "disable_automatic_states": true,
+        "encoder": null,
+        "icon": "plugins/de.felitendo.obs-tools.sdPlugin/images/actions/mute.svg",
+        "name": "Source Mute Toggle",
+        "plugin": "de.felitendo.obs-tools.sdPlugin",
+        "property_inspector": "",
+        "states": [
+          {
+            "alignment": "bottom",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/keys/unmuted.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 11,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          },
+          {
+            "alignment": "bottom",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/keys/muted.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 11,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Mute or unmute an audio source.",
+        "uuid": "de.felitendo.obs-tools.mutetoggle",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.5.0",
+      "current_state": 0,
+      "settings": {
+        "input": "Mic/Aux"
+      },
+      "states": [
+        {
+          "alignment": "bottom",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ0IDIyKSBzY2FsZSgyLjMzMykiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNkI2QiIgY29sb3I9IiM2QjZCNkIiIHN0cm9rZS13aWR0aD0iMi44NjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIgMTIpIHNjYWxlKDAuODM5KSB0cmFuc2xhdGUoLTEyIC0xMy4xMDMpIj48cGF0aCBkPSJNMTIgM3Y5Ii8+PHBhdGggZD0iTTE4LjQgNi42YTkgOSAwIDEgMS0xMi44IDAiLz48L2c+PC9nPjx0ZXh0IHg9IjcyIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSInSW50ZXInLCdOb3RvIFNhbnMnLCdEZWphVnUgU2FucycsJ0xpYmVyYXRpb24gU2Fucycsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzlBOUFBMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T0JTIG9mZmxpbmU8L3RleHQ+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        },
+        {
+          "alignment": "bottom",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ0IDIyKSBzY2FsZSgyLjMzMykiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNkI2QiIgY29sb3I9IiM2QjZCNkIiIHN0cm9rZS13aWR0aD0iMi44NjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIgMTIpIHNjYWxlKDAuODM5KSB0cmFuc2xhdGUoLTEyIC0xMy4xMDMpIj48cGF0aCBkPSJNMTIgM3Y5Ii8+PHBhdGggZD0iTTE4LjQgNi42YTkgOSAwIDEgMS0xMi44IDAiLz48L2c+PC9nPjx0ZXh0IHg9IjcyIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSInSW50ZXInLCdOb3RvIFNhbnMnLCdEZWphVnUgU2FucycsJ0xpYmVyYXRpb24gU2Fucycsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzlBOUFBMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T0JTIG9mZmxpbmU8L3RleHQ+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad"
+        ],
+        "disable_automatic_states": true,
+        "encoder": null,
+        "icon": "plugins/de.felitendo.obs-tools.sdPlugin/images/actions/mute.svg",
+        "name": "Source Mute Toggle",
+        "plugin": "de.felitendo.obs-tools.sdPlugin",
+        "property_inspector": "",
+        "states": [
+          {
+            "alignment": "bottom",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/keys/unmuted.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 11,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          },
+          {
+            "alignment": "bottom",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/keys/muted.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 11,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Mute or unmute an audio source.",
+        "uuid": "de.felitendo.obs-tools.mutetoggle",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.6.0",
+      "current_state": 0,
+      "settings": {
+        "input": "Desktop Audio"
+      },
+      "states": [
+        {
+          "alignment": "bottom",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ0IDIyKSBzY2FsZSgyLjMzMykiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNkI2QiIgY29sb3I9IiM2QjZCNkIiIHN0cm9rZS13aWR0aD0iMi44NjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIgMTIpIHNjYWxlKDAuODM5KSB0cmFuc2xhdGUoLTEyIC0xMy4xMDMpIj48cGF0aCBkPSJNMTIgM3Y5Ii8+PHBhdGggZD0iTTE4LjQgNi42YTkgOSAwIDEgMS0xMi44IDAiLz48L2c+PC9nPjx0ZXh0IHg9IjcyIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSInSW50ZXInLCdOb3RvIFNhbnMnLCdEZWphVnUgU2FucycsJ0xpYmVyYXRpb24gU2Fucycsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzlBOUFBMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T0JTIG9mZmxpbmU8L3RleHQ+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        },
+        {
+          "alignment": "bottom",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ0IDIyKSBzY2FsZSgyLjMzMykiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNkI2QiIgY29sb3I9IiM2QjZCNkIiIHN0cm9rZS13aWR0aD0iMi44NjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIgMTIpIHNjYWxlKDAuODM5KSB0cmFuc2xhdGUoLTEyIC0xMy4xMDMpIj48cGF0aCBkPSJNMTIgM3Y5Ii8+PHBhdGggZD0iTTE4LjQgNi42YTkgOSAwIDEgMS0xMi44IDAiLz48L2c+PC9nPjx0ZXh0IHg9IjcyIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSInSW50ZXInLCdOb3RvIFNhbnMnLCdEZWphVnUgU2FucycsJ0xpYmVyYXRpb24gU2Fucycsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzlBOUFBMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T0JTIG9mZmxpbmU8L3RleHQ+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad"
+        ],
+        "disable_automatic_states": true,
+        "encoder": null,
+        "icon": "plugins/de.felitendo.obs-tools.sdPlugin/images/actions/virtualcam.svg",
+        "name": "Virtual Camera Toggle",
+        "plugin": "de.felitendo.obs-tools.sdPlugin",
+        "property_inspector": "",
+        "states": [
+          {
+            "alignment": "bottom",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/keys/virtualcam.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 11,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          },
+          {
+            "alignment": "bottom",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/keys/virtualcam-on.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 11,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Start or stop the OBS virtual camera.",
+        "uuid": "de.felitendo.obs-tools.virtualcam",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.7.0",
+      "current_state": 0,
+      "settings": {},
+      "states": [
+        {
+          "alignment": "bottom",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ0IDIyKSBzY2FsZSgyLjMzMykiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNkI2QiIgY29sb3I9IiM2QjZCNkIiIHN0cm9rZS13aWR0aD0iMi44NjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIgMTIpIHNjYWxlKDAuODM5KSB0cmFuc2xhdGUoLTEyIC0xMy4xMDMpIj48cGF0aCBkPSJNMTIgM3Y5Ii8+PHBhdGggZD0iTTE4LjQgNi42YTkgOSAwIDEgMS0xMi44IDAiLz48L2c+PC9nPjx0ZXh0IHg9IjcyIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSInSW50ZXInLCdOb3RvIFNhbnMnLCdEZWphVnUgU2FucycsJ0xpYmVyYXRpb24gU2Fucycsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzlBOUFBMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T0JTIG9mZmxpbmU8L3RleHQ+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        },
+        {
+          "alignment": "bottom",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ0IDIyKSBzY2FsZSgyLjMzMykiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNkI2QiIgY29sb3I9IiM2QjZCNkIiIHN0cm9rZS13aWR0aD0iMi44NjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIgMTIpIHNjYWxlKDAuODM5KSB0cmFuc2xhdGUoLTEyIC0xMy4xMDMpIj48cGF0aCBkPSJNMTIgM3Y5Ii8+PHBhdGggZD0iTTE4LjQgNi42YTkgOSAwIDEgMS0xMi44IDAiLz48L2c+PC9nPjx0ZXh0IHg9IjcyIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSInSW50ZXInLCdOb3RvIFNhbnMnLCdEZWphVnUgU2FucycsJ0xpYmVyYXRpb24gU2Fucycsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzlBOUFBMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T0JTIG9mZmxpbmU8L3RleHQ+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    }
+  ],
+  "sliders": [
+    {
+      "action": {
+        "controllers": [
+          "Encoder"
+        ],
+        "disable_automatic_states": true,
+        "encoder": {
+          "background": "",
+          "icon": "plugins/de.felitendo.obs-tools.sdPlugin/images/encoder/scene.svg",
+          "layout": "layouts/scene-dial.json",
+          "stack_color": "",
+          "trigger_description": {
+            "long_touch": "",
+            "push": "Switch",
+            "rotate": "Pick a scene",
+            "touch": "Switch"
+          }
+        },
+        "icon": "plugins/de.felitendo.obs-tools.sdPlugin/images/actions/scene.svg",
+        "name": "Scene (Dial)",
+        "plugin": "de.felitendo.obs-tools.sdPlugin",
+        "property_inspector": "",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/encoder/scene-key.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Turn the dial to pick a scene (with a picture of it), press to switch.",
+        "uuid": "de.felitendo.obs-tools.scenedial",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Encoder.0.0",
+      "current_state": 0,
+      "settings": {},
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/encoder/scene-key.svg",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Encoder"
+        ],
+        "disable_automatic_states": true,
+        "encoder": {
+          "background": "",
+          "icon": "plugins/de.felitendo.obs-tools.sdPlugin/images/encoder/volume.svg",
+          "layout": "layouts/volume-meter.json",
+          "stack_color": "",
+          "trigger_description": {
+            "long_touch": "",
+            "push": "Mute",
+            "rotate": "Volume",
+            "touch": "Mute"
+          }
+        },
+        "icon": "plugins/de.felitendo.obs-tools.sdPlugin/images/actions/volume.svg",
+        "name": "Volume (Dial)",
+        "plugin": "de.felitendo.obs-tools.sdPlugin",
+        "property_inspector": "",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/encoder/volume-key.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Turn the dial to change the volume of an audio source, with a live level meter. Press or touch to mute.",
+        "uuid": "de.felitendo.obs-tools.inputvolume",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Encoder.1.0",
+      "current_state": 0,
+      "settings": {
+        "input": "Mic/Aux"
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/encoder/volume-key.svg",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Encoder"
+        ],
+        "disable_automatic_states": true,
+        "encoder": {
+          "background": "",
+          "icon": "plugins/de.felitendo.obs-tools.sdPlugin/images/encoder/volume.svg",
+          "layout": "layouts/volume-meter.json",
+          "stack_color": "",
+          "trigger_description": {
+            "long_touch": "",
+            "push": "Mute",
+            "rotate": "Volume",
+            "touch": "Mute"
+          }
+        },
+        "icon": "plugins/de.felitendo.obs-tools.sdPlugin/images/actions/volume.svg",
+        "name": "Volume (Dial)",
+        "plugin": "de.felitendo.obs-tools.sdPlugin",
+        "property_inspector": "",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/encoder/volume-key.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Turn the dial to change the volume of an audio source, with a live level meter. Press or touch to mute.",
+        "uuid": "de.felitendo.obs-tools.inputvolume",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Encoder.2.0",
+      "current_state": 0,
+      "settings": {
+        "input": "Desktop Audio"
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "plugins/de.felitendo.obs-tools.sdPlugin/images/encoder/volume-key.svg",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": false,
+        "encoder": {
+          "background": "",
+          "icon": "",
+          "layout": "$B1",
+          "stack_color": "",
+          "trigger_description": {
+            "long_touch": "",
+            "push": "Home",
+            "rotate": "Previous / next profile",
+            "touch": "Home"
+          }
+        },
+        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+        "name": "Switch Profile",
+        "plugin": "com.amansprojects.starterpack.sdPlugin",
+        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/switchProfile.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Switch the selected profile",
+        "uuid": "com.amansprojects.starterpack.switchprofile",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Encoder.3.0",
+      "current_state": 0,
+      "settings": {
+        "anticlockwise": "Engineering",
+        "clockwise": "Gaming",
+        "device": "sd-A00WA5281KASUM",
+        "profile": "Default"
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDQiIGhlaWdodD0iMTQ0IiB2aWV3Qm94PSIwIDAgMTQ0IDE0NCI+PHJlY3Qgd2lkdGg9IjE0NCIgaGVpZ2h0PSIxNDQiIHJ4PSIxNCIgZmlsbD0iIzI2MjgyZCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LDE0KSBzY2FsZSgyLjUpIiBmaWxsPSJub25lIiBzdHJva2U9IiNlNmU4ZWIiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDExLjUgMTIgNGw5IDcuNU01LjUgMTB2MTBoNXYtNmgzdjZoNVYxMCIvPjwvZz48dGV4dCB4PSIxNCIgeT0iMTI4IiBmaWxsPSIjZmZmZmZmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGxldHRlci1zcGFjaW5nPSItMC41Ij5Ib21lPC90ZXh0Pjwvc3ZnPgo=",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": false,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    }
+  ]
+}

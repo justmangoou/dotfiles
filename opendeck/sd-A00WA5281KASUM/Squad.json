@@ -1,0 +1,795 @@
+{
+  "infobars": [],
+  "keys": [
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": false,
+        "encoder": null,
+        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+        "name": "Switch Profile",
+        "plugin": "com.amansprojects.starterpack.sdPlugin",
+        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/switchProfile.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Switch the selected profile",
+        "uuid": "com.amansprojects.starterpack.switchprofile",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.0.0",
+      "current_state": 0,
+      "settings": {
+        "anticlockwise": "Default",
+        "clockwise": "Default",
+        "device": "sd-A00WA5281KASUM",
+        "profile": "Default"
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDQiIGhlaWdodD0iMTQ0IiB2aWV3Qm94PSIwIDAgMTQ0IDE0NCI+PHJlY3Qgd2lkdGg9IjE0NCIgaGVpZ2h0PSIxNDQiIHJ4PSIxNCIgZmlsbD0iIzI2MjgyZCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LDE0KSBzY2FsZSgyLjUpIiBmaWxsPSJub25lIiBzdHJva2U9IiNlNmU4ZWIiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDExLjUgMTIgNGw5IDcuNU01LjUgMTB2MTBoNXYtNmgzdjZoNVYxMCIvPjwvZz48dGV4dCB4PSIxNCIgeT0iMTI4IiBmaWxsPSIjZmZmZmZmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGxldHRlci1zcGFjaW5nPSItMC41Ij5Ib21lPC90ZXh0Pjwvc3ZnPgo=",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": false,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": true,
+        "encoder": {
+          "background": "",
+          "icon": "",
+          "layout": "layouts/strip.json",
+          "stack_color": "#3ecf8e",
+          "trigger_description": {
+            "long_touch": "",
+            "push": "Start or stop replay",
+            "rotate": "Browse recent saves",
+            "touch": "Show / open a save"
+          }
+        },
+        "icon": "plugins/com.github.justmangoou.oaclip.sdPlugin/icons/replay.svg",
+        "name": "Replay",
+        "plugin": "com.github.justmangoou.oaclip.sdPlugin",
+        "property_inspector": "",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.github.justmangoou.oaclip.sdPlugin/icons/replay.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Start or stop the replay buffer. Shows how long it is and how full.",
+        "uuid": "justmangoou.oaclip.replay",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.1.0",
+      "current_state": 0,
+      "settings": {},
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDQiIGhlaWdodD0iMTQ0IiB2aWV3Qm94PSIwIDAgMTQ0IDE0NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJrIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgcng9IjE0Ii8+PC9jbGlwUGF0aD48L2RlZnM+PGcgY2xpcC1wYXRoPSJ1cmwoI2spIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgZmlsbD0iIzBmN2QyZSIvPjx0ZXh0IHg9IjEzMSIgeT0iMzQiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC45NSIgZm9udC1zaXplPSIyMSIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBsZXR0ZXItc3BhY2luZz0iMCIgdGV4dC1hbmNob3I9ImVuZCI+T048L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQsMTMpIHNjYWxlKDEuMjUpIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAgMTJhOCA4IDAgMSAxLTIuNi01LjkiLz48cGF0aCBkPSJNMTkuOSAzLjR2My45aC0zLjkiLz48L2c+PHRleHQgeD0iMTQiIHk9Ijc2IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjEiIGZvbnQtc2l6ZT0iNDQiIGZvbnQtZmFtaWx5PSJMaWJlcmF0aW9uIFNhbnMsIERlamFWdSBTYW5zLCBIZWx2ZXRpY2EsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgbGV0dGVyLXNwYWNpbmc9Ii0xIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjEwbTwvdGV4dD48dGV4dCB4PSIxNCIgeT0iMTAzIiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuOSIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJub3JtYWwiIGxldHRlci1zcGFjaW5nPSIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkRQLTMgwrcgNjAgZnBzPC90ZXh0Pjx0ZXh0IHg9IjE0IiB5PSIxMjYiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC45IiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iTGliZXJhdGlvbiBTYW5zLCBEZWphVnUgU2FucywgSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgbGV0dGVyLXNwYWNpbmc9IjAiIHRleHQtYW5jaG9yPSJzdGFydCI+MS41R0IgUkFNPC90ZXh0PjwvZz48L3N2Zz4=",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": true,
+        "encoder": {
+          "background": "",
+          "icon": "",
+          "layout": "layouts/strip.json",
+          "stack_color": "#3ba7f0",
+          "trigger_description": {
+            "long_touch": "",
+            "push": "Save",
+            "rotate": "Choose how much to save",
+            "touch": "Save"
+          }
+        },
+        "icon": "plugins/com.github.justmangoou.oaclip.sdPlugin/icons/save.svg",
+        "name": "Save Replay",
+        "plugin": "com.github.justmangoou.oaclip.sdPlugin",
+        "property_inspector": "plugins/com.github.justmangoou.oaclip.sdPlugin/pi/save.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.github.justmangoou.oaclip.sdPlugin/icons/save.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Save the replay buffer, whole or the last few seconds, and show the file it wrote.",
+        "uuid": "justmangoou.oaclip.save",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.2.0",
+      "current_state": 0,
+      "settings": {
+        "seconds": 300
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDQiIGhlaWdodD0iMTQ0IiB2aWV3Qm94PSIwIDAgMTQ0IDE0NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJrIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgcng9IjE0Ii8+PC9jbGlwUGF0aD48L2RlZnM+PGcgY2xpcC1wYXRoPSJ1cmwoI2spIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgZmlsbD0iIzI1NjNkNiIvPjx0ZXh0IHg9IjEzMSIgeT0iMzQiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC45NSIgZm9udC1zaXplPSIyMSIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBsZXR0ZXItc3BhY2luZz0iMCIgdGV4dC1hbmNob3I9ImVuZCI+UkVBRFk8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQsMTMpIHNjYWxlKDEuMjUpIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMy42djEwLjQiLz48cGF0aCBkPSJNNy40IDkuNiAxMiAxNC4ybDQuNi00LjYiLz48cGF0aCBkPSJNNC40IDE2LjZ2Mi42YTEuNCAxLjQgMCAwIDAgMS40IDEuNGgxMi40YTEuNCAxLjQgMCAwIDAgMS40LTEuNHYtMi42Ii8+PC9nPjx0ZXh0IHg9IjE0IiB5PSIxMDIiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMSIgZm9udC1zaXplPSI1OCIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBsZXR0ZXItc3BhY2luZz0iLTEiIHRleHQtYW5jaG9yPSJzdGFydCI+NW08L3RleHQ+PHRleHQgeD0iMTQiIHk9IjEyNiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjkiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJMaWJlcmF0aW9uIFNhbnMsIERlamFWdSBTYW5zLCBIZWx2ZXRpY2EsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0ibm9ybWFsIiBsZXR0ZXItc3BhY2luZz0iMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5zYXZlIHJlcGxheTwvdGV4dD48L2c+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": true,
+        "encoder": {
+          "background": "",
+          "icon": "",
+          "layout": "layouts/strip.json",
+          "stack_color": "#3ba7f0",
+          "trigger_description": {
+            "long_touch": "",
+            "push": "Save",
+            "rotate": "Choose how much to save",
+            "touch": "Save"
+          }
+        },
+        "icon": "plugins/com.github.justmangoou.oaclip.sdPlugin/icons/save.svg",
+        "name": "Save Replay",
+        "plugin": "com.github.justmangoou.oaclip.sdPlugin",
+        "property_inspector": "plugins/com.github.justmangoou.oaclip.sdPlugin/pi/save.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.github.justmangoou.oaclip.sdPlugin/icons/save.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Save the replay buffer, whole or the last few seconds, and show the file it wrote.",
+        "uuid": "justmangoou.oaclip.save",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.3.0",
+      "current_state": 0,
+      "settings": {
+        "seconds": 600
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDQiIGhlaWdodD0iMTQ0IiB2aWV3Qm94PSIwIDAgMTQ0IDE0NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJrIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgcng9IjE0Ii8+PC9jbGlwUGF0aD48L2RlZnM+PGcgY2xpcC1wYXRoPSJ1cmwoI2spIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgZmlsbD0iIzI1NjNkNiIvPjx0ZXh0IHg9IjEzMSIgeT0iMzQiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC45NSIgZm9udC1zaXplPSIyMSIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBsZXR0ZXItc3BhY2luZz0iMCIgdGV4dC1hbmNob3I9ImVuZCI+UkVBRFk8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQsMTMpIHNjYWxlKDEuMjUpIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMy42djEwLjQiLz48cGF0aCBkPSJNNy40IDkuNiAxMiAxNC4ybDQuNi00LjYiLz48cGF0aCBkPSJNNC40IDE2LjZ2Mi42YTEuNCAxLjQgMCAwIDAgMS40IDEuNGgxMi40YTEuNCAxLjQgMCAwIDAgMS40LTEuNHYtMi42Ii8+PC9nPjx0ZXh0IHg9IjE0IiB5PSIxMDIiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMSIgZm9udC1zaXplPSI1NyIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBsZXR0ZXItc3BhY2luZz0iLTEiIHRleHQtYW5jaG9yPSJzdGFydCI+MTBtPC90ZXh0Pjx0ZXh0IHg9IjE0IiB5PSIxMjYiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC45IiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iTGliZXJhdGlvbiBTYW5zLCBEZWphVnUgU2FucywgSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgbGV0dGVyLXNwYWNpbmc9IjAiIHRleHQtYW5jaG9yPSJzdGFydCI+c2F2ZSByZXBsYXk8L3RleHQ+PC9nPjwvc3ZnPg==",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad"
+        ],
+        "disable_automatic_states": true,
+        "encoder": null,
+        "icon": "plugins/com.github.justmangoou.oamacro.sdPlugin/icon.svg",
+        "name": "Mouse",
+        "plugin": "com.github.justmangoou.oamacro.sdPlugin",
+        "property_inspector": "plugins/com.github.justmangoou.oamacro.sdPlugin/pi/mouse.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.github.justmangoou.oamacro.sdPlugin/icon.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Auto click",
+        "uuid": "com.github.justmangoou.oamacro.mouse",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.4.0",
+      "current_state": 0,
+      "settings": {
+        "click_type": "Single",
+        "interval": 10
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDQiIGhlaWdodD0iMTQ0IiB2aWV3Qm94PSIwIDAgMTQ0IDE0NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJrIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgcng9IjE0Ii8+PC9jbGlwUGF0aD48L2RlZnM+PGcgY2xpcC1wYXRoPSJ1cmwoI2spIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgZmlsbD0iIzI2MjgyZCIvPjx0ZXh0IHg9IjEzMSIgeT0iMzQiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC45NSIgZm9udC1zaXplPSIyMSIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBsZXR0ZXItc3BhY2luZz0iMCIgdGV4dC1hbmNob3I9ImVuZCI+T0ZGPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LDEzKSBzY2FsZSgxLjI1KSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTguNSA4LjVsMTIgNS01IDItMiA1eiIvPjxwYXRoIGQ9Ik04IDJ2My4yTTIgOGgzLjJNMy44IDMuOGwyLjIgMi4yIi8+PC9nPjx0ZXh0IHg9IjE0IiB5PSIxMDIiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMSIgZm9udC1zaXplPSI0NSIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBsZXR0ZXItc3BhY2luZz0iLTEiIHRleHQtYW5jaG9yPSJzdGFydCI+MTAwL3M8L3RleHQ+PHRleHQgeD0iMTQiIHk9IjEyNiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjkiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJMaWJlcmF0aW9uIFNhbnMsIERlamFWdSBTYW5zLCBIZWx2ZXRpY2EsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0ibm9ybWFsIiBsZXR0ZXItc3BhY2luZz0iMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5sZWZ0IHNpbmdsZTwvdGV4dD48L2c+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad"
+        ],
+        "disable_automatic_states": true,
+        "encoder": null,
+        "icon": "plugins/com.github.justmangoou.oamacro.sdPlugin/icons/keys.svg",
+        "name": "Keys",
+        "plugin": "com.github.justmangoou.oamacro.sdPlugin",
+        "property_inspector": "plugins/com.github.justmangoou.oamacro.sdPlugin/pi/keyboard.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.github.justmangoou.oamacro.sdPlugin/keys/keys.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Press several keys together, over and over or held",
+        "uuid": "com.github.justmangoou.oamacro.keys",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.5.0",
+      "current_state": 0,
+      "settings": {
+        "interval": 100,
+        "keys": "q e r",
+        "mode": "Repeat"
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDQiIGhlaWdodD0iMTQ0IiB2aWV3Qm94PSIwIDAgMTQ0IDE0NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJrIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgcng9IjE0Ii8+PC9jbGlwUGF0aD48L2RlZnM+PGcgY2xpcC1wYXRoPSJ1cmwoI2spIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgZmlsbD0iIzI2MjgyZCIvPjx0ZXh0IHg9IjEzMSIgeT0iMzQiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC45NSIgZm9udC1zaXplPSIyMSIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBsZXR0ZXItc3BhY2luZz0iMCIgdGV4dC1hbmNob3I9ImVuZCI+T0ZGPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LDEzKSBzY2FsZSgxLjI1KSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTMuNSA2LjVoMTdhMSAxIDAgMCAxIDEgMXY5YTEgMSAwIDAgMS0xIDFoLTE3YTEgMSAwIDAgMS0xLTF2LTlhMSAxIDAgMCAxIDEtMXoiLz48cGF0aCBkPSJNNiAxMGguMDFNMTAgMTBoLjAxTTE0IDEwaC4wMU0xOCAxMGguMDFNOCAxNGg4Ii8+PC9nPjx0ZXh0IHg9IjE0IiB5PSIxMDIiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMSIgZm9udC1zaXplPSIzNyIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBsZXR0ZXItc3BhY2luZz0iLTEiIHRleHQtYW5jaG9yPSJzdGFydCI+USBFIFI8L3RleHQ+PHRleHQgeD0iMTQiIHk9IjEyNiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjkiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJMaWJlcmF0aW9uIFNhbnMsIERlamFWdSBTYW5zLCBIZWx2ZXRpY2EsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0ibm9ybWFsIiBsZXR0ZXItc3BhY2luZz0iMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij4xMC9zPC90ZXh0PjwvZz48L3N2Zz4=",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    null,
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": true,
+        "encoder": {
+          "background": "",
+          "icon": "",
+          "layout": "layouts/strip.json",
+          "stack_color": "#e5484d",
+          "trigger_description": {
+            "long_touch": "",
+            "push": "Start or stop recording",
+            "rotate": "(pause is not supported while replay runs)",
+            "touch": "Start or stop recording"
+          }
+        },
+        "icon": "plugins/com.github.justmangoou.oaclip.sdPlugin/icons/record.svg",
+        "name": "Record",
+        "plugin": "com.github.justmangoou.oaclip.sdPlugin",
+        "property_inspector": "",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.github.justmangoou.oaclip.sdPlugin/keys/record.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Start or stop a recording inside the replay buffer. Shows elapsed time and file size.",
+        "uuid": "justmangoou.oaclip.record",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.7.0",
+      "current_state": 0,
+      "settings": {},
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDQiIGhlaWdodD0iMTQ0IiB2aWV3Qm94PSIwIDAgMTQ0IDE0NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJrIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgcng9IjE0Ii8+PC9jbGlwUGF0aD48L2RlZnM+PGcgY2xpcC1wYXRoPSJ1cmwoI2spIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgZmlsbD0iIzI2MjgyZCIvPjx0ZXh0IHg9IjEzMSIgeT0iMzQiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC45NSIgZm9udC1zaXplPSIyMSIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBsZXR0ZXItc3BhY2luZz0iMCIgdGV4dC1hbmNob3I9ImVuZCI+T0ZGPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LDEzKSBzY2FsZSgxLjI1KSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTEyIDYuNmE1LjQgNS40IDAgMSAxIDAgMTAuOCA1LjQgNS40IDAgMCAxIDAtMTAuOHoiLz48L2c+PHRleHQgeD0iMTQiIHk9IjEwMiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjUiIGZvbnQtc2l6ZT0iNDQiIGZvbnQtZmFtaWx5PSJMaWJlcmF0aW9uIFNhbnMsIERlamFWdSBTYW5zLCBIZWx2ZXRpY2EsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgbGV0dGVyLXNwYWNpbmc9Ii0xIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPi0tOi0tPC90ZXh0Pjx0ZXh0IHg9IjE0IiB5PSIxMjYiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC45IiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iTGliZXJhdGlvbiBTYW5zLCBEZWphVnUgU2FucywgSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9Im5vcm1hbCIgbGV0dGVyLXNwYWNpbmc9IjAiIHRleHQtYW5jaG9yPSJzdGFydCI+ZHVyaW5nIHJlcGxheTwvdGV4dD48L2c+PC9zdmc+",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    }
+  ],
+  "sliders": [
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": true,
+        "encoder": {
+          "background": "",
+          "icon": "",
+          "layout": "$B1",
+          "stack_color": "",
+          "trigger_description": {
+            "long_touch": "",
+            "push": "",
+            "rotate": "",
+            "touch": ""
+          }
+        },
+        "icon": "plugins/me.amankhanna.oadiscord/actions/volumeControl.svg",
+        "name": "Volume Control",
+        "plugin": "me.amankhanna.oadiscord",
+        "property_inspector": "plugins/me.amankhanna.oadiscord/pi/volumecontrol.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/me.amankhanna.oadiscord/actions/volumeControl.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Control the volume levels of audio input and output devices",
+        "uuid": "me.amankhanna.oadiscord.volumecontrol",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Encoder.0.0",
+      "current_state": 0,
+      "settings": {},
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "plugins/me.amankhanna.oadiscord/actions/volumeControl.svg",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": true,
+        "encoder": {
+          "background": "",
+          "icon": "",
+          "layout": "$B1",
+          "stack_color": "",
+          "trigger_description": {
+            "long_touch": "",
+            "push": "",
+            "rotate": "",
+            "touch": ""
+          }
+        },
+        "icon": "plugins/me.amankhanna.oadiscord/actions/volumeControl.svg",
+        "name": "Volume Control",
+        "plugin": "me.amankhanna.oadiscord",
+        "property_inspector": "plugins/me.amankhanna.oadiscord/pi/volumecontrol.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/me.amankhanna.oadiscord/actions/volumeControl.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Control the volume levels of audio input and output devices",
+        "uuid": "me.amankhanna.oadiscord.volumecontrol",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Encoder.1.0",
+      "current_state": 0,
+      "settings": {
+        "device_type": "Output"
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "plugins/me.amankhanna.oadiscord/actions/volumeControl.svg",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Encoder"
+        ],
+        "disable_automatic_states": true,
+        "encoder": {
+          "background": "",
+          "icon": "",
+          "layout": "$B1",
+          "stack_color": "",
+          "trigger_description": {
+            "long_touch": "",
+            "push": "",
+            "rotate": "",
+            "touch": ""
+          }
+        },
+        "icon": "plugins/com.github.justmangoou.oalimusic.sdPlugin/actions/nowplaying.svg",
+        "name": "Now Playing",
+        "plugin": "com.github.justmangoou.oalimusic.sdPlugin",
+        "property_inspector": "plugins/com.github.justmangoou.oalimusic.sdPlugin/pi/nowplaying.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.github.justmangoou.oalimusic.sdPlugin/actions/nowplaying.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "The current song, with volume on the dial",
+        "uuid": "com.github.justmangoou.oalimusic.nowplaying",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Encoder.2.0",
+      "current_state": 0,
+      "settings": {
+        "step_size": 2
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "plugins/com.github.justmangoou.oalimusic.sdPlugin/actions/nowplaying.svg",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": true,
+        "encoder": {
+          "background": "",
+          "icon": "",
+          "layout": "layouts/strip.json",
+          "stack_color": "#e5484d",
+          "trigger_description": {
+            "long_touch": "",
+            "push": "Mark, then save",
+            "rotate": "Move the mark",
+            "touch": "Cancel the mark"
+          }
+        },
+        "icon": "plugins/com.github.justmangoou.oaclip.sdPlugin/icons/section.svg",
+        "name": "Save Section",
+        "plugin": "com.github.justmangoou.oaclip.sdPlugin",
+        "property_inspector": "plugins/com.github.justmangoou.oaclip.sdPlugin/pi/section.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.github.justmangoou.oaclip.sdPlugin/icons/section.svg",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 16,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Press to mark a start, press again to save from the mark to now. On a dial, turn to move the mark.",
+        "uuid": "justmangoou.oaclip.section",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Encoder.3.0",
+      "current_state": 0,
+      "settings": {},
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#000000",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDQiIGhlaWdodD0iMTQ0IiB2aWV3Qm94PSIwIDAgMTQ0IDE0NCI+PGRlZnM+PGNsaXBQYXRoIGlkPSJrIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgcng9IjE0Ii8+PC9jbGlwUGF0aD48L2RlZnM+PGcgY2xpcC1wYXRoPSJ1cmwoI2spIj48cmVjdCB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgZmlsbD0iIzI1NjNkNiIvPjx0ZXh0IHg9IjEzMSIgeT0iMzQiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC45NSIgZm9udC1zaXplPSIyMSIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBsZXR0ZXItc3BhY2luZz0iMCIgdGV4dC1hbmNob3I9ImVuZCI+UkVBRFk8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQsMTMpIHNjYWxlKDEuMjUpIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgOS42YTIuNCAyLjQgMCAxIDEgMCA0LjggMi40IDIuNCAwIDAgMSAwLTQuOHoiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik04IDQuNEg1LjR2MTUuMkg4TTE2IDQuNGgyLjZ2MTUuMkgxNiIvPjwvZz48dGV4dCB4PSIxNCIgeT0iMTAyIiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuNSIgZm9udC1zaXplPSI0NCIgZm9udC1mYW1pbHk9IkxpYmVyYXRpb24gU2FucywgRGVqYVZ1IFNhbnMsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBsZXR0ZXItc3BhY2luZz0iLTEiIHRleHQtYW5jaG9yPSJzdGFydCI+LS06LS08L3RleHQ+PHRleHQgeD0iMTQiIHk9IjEyNiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjkiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJMaWJlcmF0aW9uIFNhbnMsIERlamFWdSBTYW5zLCBIZWx2ZXRpY2EsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0ibm9ybWFsIiBsZXR0ZXItc3BhY2luZz0iMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5wcmVzcyB0byBtYXJrPC90ZXh0PjwvZz48L3N2Zz4=",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 16,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    }
+  ]
+}

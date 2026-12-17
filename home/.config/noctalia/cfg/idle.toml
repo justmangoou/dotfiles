@@ -1,0 +1,22 @@
+# Idle: no lock, no sleep. Dim starts at 3 min, screens off at 5 min (OLED protection).
+# The dim is the pre-action fade; any input cancels it.
+
+[idle]
+behavior_order = [ "screen-off" ]
+pre_action_fade_seconds = 120.0
+
+[idle.behavior.screen-off]
+action = "screen_off"
+enabled = true
+timeout = 300.0
+
+[idle.behavior.lock]
+action = "lock"
+enabled = false
+
+[idle.behavior.lock-and-suspend]
+action = "lock_and_suspend"
+enabled = false
+
+[lockscreen]
+lock_before_suspend = false

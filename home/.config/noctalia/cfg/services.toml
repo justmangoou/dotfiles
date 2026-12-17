@@ -1,0 +1,8 @@
+# Weather and location.
+
+[weather]
+enabled = true
+unit = "metric"
+
+[location]
+auto_locate = true

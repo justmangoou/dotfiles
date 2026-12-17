@@ -1,0 +1,26 @@
+# Core shell behavior, panels, launcher, screenshots.
+
+[shell]
+polkit_agent = true
+setup_wizard_enabled = false
+font_family = "sans-serif"
+time_format = "{:%H:%M}"
+date_format = "%a, %d %b"
+
+    [shell.panel]
+    transparency_mode = "solid"   # true black panels = pixels off on OLED
+
+    [shell.screen_corners]
+    enabled = true                # rounded black screen corners
+    size = 20
+
+    [shell.launcher]
+    sort_by_usage = true
+    show_app_actions = true
+
+    [shell.screenshot]
+    annotate = true
+    remember_last_region = true
+
+    [shell.window_switcher]
+    mru = true

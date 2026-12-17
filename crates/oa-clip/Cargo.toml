@@ -1,0 +1,20 @@
+[package]
+name = "oaclip"
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+openaction.workspace = true
+deckui.workspace = true
+
+tokio = { workspace = true, features = ["process", "time", "sync", "net", "io-util", "fs"] }
+
+serde.workspace = true
+serde_json.workspace = true
+
+base64.workspace = true
+libc.workspace = true
+
+log.workspace = true
+simplelog.workspace = true

@@ -1,0 +1,129 @@
+{
+  "Name": "Clip",
+  "Author": "justmangoou",
+  "Version": "0.2.0",
+  "Category": "Clip",
+  "Description": "Replay buffer, instant clips and recording with GPU Screen Recorder. Icons, wording and dial behaviour from gpu-screen-recorder-opendeck (MIT).",
+  "Icon": "icons/plugin",
+  "OS": [
+    {
+      "Platform": "linux"
+    }
+  ],
+  "CodePaths": {
+    "x86_64-unknown-linux-gnu": "oaclip-x86_64-unknown-linux-gnu",
+    "aarch64-unknown-linux-gnu": "oaclip-x86_64-unknown-linux-gnu"
+  },
+  "CodePathLin": "oaclip-x86_64-unknown-linux-gnu",
+  "Actions": [
+    {
+      "UUID": "justmangoou.oaclip.replay",
+      "Name": "Replay",
+      "Icon": "icons/replay",
+      "Tooltip": "Start or stop the replay buffer. Shows its length, and a bar while it fills.",
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "keys/replay",
+          "Title": ""
+        }
+      ],
+      "Encoder": {
+        "layout": "layouts/strip.json",
+        "StackColor": "#3ecf8e",
+        "TriggerDescription": {
+          "Rotate": "Browse recent saves",
+          "Push": "Start or stop replay",
+          "Touch": "Show / open a save"
+        }
+      }
+    },
+    {
+      "UUID": "justmangoou.oaclip.save",
+      "Name": "Save Replay",
+      "Icon": "icons/save",
+      "Tooltip": "Save the replay buffer, whole or the last few seconds, and show the file it wrote.",
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "keys/save",
+          "Title": ""
+        }
+      ],
+      "PropertyInspectorPath": "pi/save.html",
+      "Encoder": {
+        "layout": "layouts/strip.json",
+        "StackColor": "#3ba7f0",
+        "TriggerDescription": {
+          "Rotate": "Choose how much to save",
+          "Push": "Save",
+          "Touch": "Save"
+        }
+      }
+    },
+    {
+      "UUID": "justmangoou.oaclip.section",
+      "Name": "Save Section",
+      "Icon": "icons/section",
+      "Tooltip": "Press to mark a start, press again to save from the mark to now. On a dial, each click moves the mark 3 seconds.",
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "keys/section",
+          "Title": ""
+        }
+      ],
+      "Encoder": {
+        "layout": "layouts/strip.json",
+        "StackColor": "#e5484d",
+        "TriggerDescription": {
+          "Rotate": "Move the mark (3 s per click)",
+          "Push": "Mark, then save",
+          "Touch": "Cancel the mark"
+        }
+      }
+    },
+    {
+      "UUID": "justmangoou.oaclip.record",
+      "Name": "Record",
+      "Icon": "icons/record",
+      "Tooltip": "Start or stop a recording inside the replay buffer. Shows elapsed time and file size.",
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "keys/record",
+          "Title": ""
+        }
+      ],
+      "Encoder": {
+        "layout": "layouts/strip.json",
+        "StackColor": "#e5484d",
+        "TriggerDescription": {
+          "Rotate": "(pause is not supported while replay runs)",
+          "Push": "Start or stop recording",
+          "Touch": "Start or stop recording"
+        }
+      }
+    }
+  ]
+}

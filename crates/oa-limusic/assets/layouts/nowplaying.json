@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/layout.json",
+	"id": "oalimusic-nowplaying",
+	"items": [
+		{
+			"key": "canvas",
+			"type": "pixmap",
+			"rect": [0, 0, 200, 100],
+			"zOrder": 0
+		},
+		{
+			"key": "track",
+			"type": "text",
+			"rect": [8, 10, 184, 24],
+			"zOrder": 1,
+			"font": { "size": 18, "weight": 700 },
+			"alignment": "left",
+			"text-overflow": "clip"
+		},
+		{
+			"key": "artist",
+			"type": "text",
+			"rect": [72, 40, 120, 22],
+			"zOrder": 1,
+			"font": { "size": 16, "weight": 500 },
+			"alignment": "left",
+			"text-overflow": "clip"
+		},
+		{
+			"key": "art",
+			"type": "pixmap",
+			"rect": [8, 38, 56, 56],
+			"zOrder": 1
+		},
+		{
+			"key": "overlay",
+			"type": "pixmap",
+			"rect": [8, 38, 56, 56],
+			"zOrder": 2
+		}
+	]
+}

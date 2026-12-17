@@ -1,0 +1,68 @@
+{
+  "Name": "Limusic",
+  "Author": "justmangoou",
+  "Version": "0.3.0",
+  "Category": "Limusic",
+  "Icon": "icon",
+  "OS": [
+    {
+      "Platform": "linux"
+    }
+  ],
+  "CodePaths": {
+    "x86_64-unknown-linux-gnu": "oalimusic-x86_64-unknown-linux-gnu",
+    "aarch64-unknown-linux-gnu": "oalimusic-aarch64-unknown-linux-gnu"
+  },
+  "CodePathLin": "oalimusic-x86_64-unknown-linux-gnu",
+  "Actions": [
+    {
+      "UUID": "com.github.justmangoou.oalimusic.next",
+      "Name": "Next Track",
+      "Icon": "actions/next",
+      "Tooltip": "Skip to next track",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "keys/next"
+        }
+      ]
+    },
+    {
+      "UUID": "com.github.justmangoou.oalimusic.previous",
+      "Name": "Previous Track",
+      "Icon": "actions/previous",
+      "Tooltip": "Go to previous track",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "keys/previous"
+        }
+      ]
+    },
+    {
+      "UUID": "com.github.justmangoou.oalimusic.nowplaying",
+      "Name": "Now Playing",
+      "Icon": "actions/nowplaying",
+      "Tooltip": "The current song, with volume on the dial",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "layout": "layouts/nowplaying.json"
+      },
+      "PropertyInspectorPath": "pi/nowplaying.html",
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "actions/nowplaying"
+        }
+      ]
+    }
+  ]
+}
